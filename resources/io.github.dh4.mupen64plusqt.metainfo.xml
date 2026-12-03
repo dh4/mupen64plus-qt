@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.dh4.mupen64plusqt</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>BSD-3-Clause</project_license>
+
+  <name>Mupen64Plus-Qt</name>
+  <summary>A customizable launcher for Mupen64Plus</summary>
+
+  <description>
+    <p>
+      Mupen64Plus-Qt is a customizable, cross-platform launcher for the
+      Mupen64Plus Nintendo 64 emulator. It provides a graphical interface for
+      managing a ROM collection and for configuring Mupen64Plus without editing
+      its configuration file by hand.
+    </p>
+    <ul>
+      <li>Browse ROM folders in table, grid or list views</li>
+      <li>Download game information and cover images from TheGamesDB</li>
+      <li>Edit mupen64plus.cfg with a syntax-highlighting configuration editor</li>
+      <li>Configure controllers and SDL input mappings</li>
+      <li>Set global and per-game emulator, plugin and video options</li>
+      <li>View the Mupen64Plus log output</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">io.github.dh4.mupen64plusqt.desktop</launchable>
+
+  <url type="homepage">https://github.com/dh4/mupen64plus-qt</url>
+  <url type="bugtracker">https://github.com/dh4/mupen64plus-qt/issues</url>
+  <url type="vcs-browser">https://github.com/dh4/mupen64plus-qt</url>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>ROM collection in grid view</caption>
+      <image type="source">https://raw.githubusercontent.com/dh4/mupen64plus-qt/master/resources/demos/main.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>ROM collection in list view</caption>
+      <image type="source">https://raw.githubusercontent.com/dh4/mupen64plus-qt/master/resources/demos/list-view.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>Configuration editor</caption>
+      <image type="source">https://raw.githubusercontent.com/dh4/mupen64plus-qt/master/resources/demos/config-editor.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>Controller configuration</caption>
+      <image type="source">https://raw.githubusercontent.com/dh4/mupen64plus-qt/master/resources/demos/input-editor.jpg</image>
+    </screenshot>
+  </screenshots>
+
+  <developer id="io.github.dh4">
+    <name>Dan Hasting</name>
+  </developer>
+
+  <categories>
+    <category>Game</category>
+    <category>Emulator</category>
+  </categories>
+
+  <keywords>
+    <keyword>emulator</keyword>
+    <keyword>mupen64plus</keyword>
+    <keyword>nintendo</keyword>
+    <keyword>n64</keyword>
+  </keywords>
+
+  <content_rating type="oars-1.1"/>
+
+  <releases>
+    <release version="1.17" date="2024-11-17"/>
+  </releases>
+</component>

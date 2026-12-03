@@ -1,6 +1,8 @@
 cmake_minimum_required(VERSION 3.16)
 project(mupen64plus-qt VERSION 1.0 LANGUAGES C CXX)
 
+include(GNUInstallDirs)
+
 set(CMAKE_INCLUDE_CURRENT_DIR ON)
 set(CMAKE_AUTOUIC ON)
 
@@ -93,6 +95,10 @@ endif()
 install(TARGETS mupen64plus-qt
     BUNDLE DESTINATION .
     RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
+)
+
+install(FILES resources/io.github.dh4.mupen64plusqt.metainfo.xml
+    DESTINATION ${CMAKE_INSTALL_DATADIR}/metainfo
 )
 
 qt_generate_deploy_app_script(

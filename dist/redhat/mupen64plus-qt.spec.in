@@ -29,16 +29,18 @@ make %{?_smp_mflags}
 
 %install
 install -Dm755 "mupen64plus-qt"                     "%{buildroot}%{_bindir}/mupen64plus-qt"
-install -Dm644 "resources/mupen64plus-qt.desktop"   "%{buildroot}%{_datadir}/applications/mupen64plus-qt.desktop"
-install -Dm644 "resources/images/mupen64plus.png"   "%{buildroot}%{_datadir}/icons/hicolor/128x128/apps/mupen64plus-qt.png"
+install -Dm644 "resources/io.github.dh4.mupen64plusqt.desktop" "%{buildroot}%{_datadir}/applications/io.github.dh4.mupen64plusqt.desktop"
+install -Dm644 "resources/images/io.github.dh4.mupen64plusqt.png" "%{buildroot}%{_datadir}/icons/hicolor/128x128/apps/io.github.dh4.mupen64plusqt.png"
 install -Dm644 "resources/mupen64plus-qt.6"         "%{buildroot}%{_mandir}/man6/mupen64plus-qt.6"
+install -Dm644 "resources/io.github.dh4.mupen64plusqt.metainfo.xml" "%{buildroot}%{_datadir}/metainfo/io.github.dh4.mupen64plusqt.metainfo.xml"
 
 %files
 %license LICENSE
 %doc README.md
 %{_bindir}/mupen64plus-qt
-%{_datadir}/applications/mupen64plus-qt.desktop
-%{_datadir}/icons/hicolor/128x128/apps/mupen64plus-qt.png
+%{_datadir}/applications/io.github.dh4.mupen64plusqt.desktop
+%{_datadir}/icons/hicolor/128x128/apps/io.github.dh4.mupen64plusqt.png
+%{_datadir}/metainfo/io.github.dh4.mupen64plusqt.metainfo.xml
 %{_mandir}/man6/mupen64plus-qt.6*
 
 %changelog

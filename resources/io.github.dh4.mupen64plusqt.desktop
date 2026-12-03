@@ -1,7 +1,7 @@
 [Desktop Entry]
 Categories=Game;Emulator;
 Exec=mupen64plus-qt
-Icon=mupen64plus-qt
+Icon=io.github.dh4.mupen64plusqt
 Terminal=false
 Type=Application
 Version=1.0
